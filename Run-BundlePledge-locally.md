@@ -2,9 +2,13 @@ Need the following support programs to deploy:
 
 Skaffold -- https://skaffold.dev/docs/install/
 
-Docker -- https://docs.docker.com/engine/install/
+Docker -- https://docs.docker.com/engine/install/ (including post-installation steps)
 
 KubeCtl (version 1.17.0) -- https://kubernetes.io/docs/tasks/tools/install-kubectl/
 
 KinD (Kubernetes in Docker) -- https://kind.sigs.k8s.io/docs/user/quick-start/
 
+
+```
+kind create cluster
+```
