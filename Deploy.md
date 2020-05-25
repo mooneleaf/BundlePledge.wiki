@@ -6,3 +6,5 @@ Docker -- https://docs.docker.com/engine/install/
 
 KubeCtl (version 1.17.0) -- https://kubernetes.io/docs/tasks/tools/install-kubectl/
 
+KinD (Kubernetes in Docker) -- https://kind.sigs.k8s.io/docs/user/quick-start/
+
