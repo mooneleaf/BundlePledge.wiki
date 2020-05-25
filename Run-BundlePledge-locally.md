@@ -8,6 +8,7 @@ KubeCtl (version 1.17.0) -- https://kubernetes.io/docs/tasks/tools/install-kubec
 
 KinD (Kubernetes in Docker) -- https://kind.sigs.k8s.io/docs/user/quick-start/
 
+npm 12 -- install using nvm https://nvm.sh
 
 ```
 kind create cluster
